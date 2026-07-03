@@ -1,0 +1,16 @@
+[project]
+name = "comfyui-jobnotify"
+version = "1.0.0"
+description = "Play a completion sound and send a webhook when a ComfyUI job finishes. Global extension, no graph node required."
+license = { text = "Apache-2.0" }
+requires-python = ">=3.9"
+dependencies = []
+readme = "README.md"
+
+[project.urls]
+Repository = "https://github.com/t22m003/ComfyUI-JobNotify"
+
+[tool.comfy]
+PublisherId = "pippingo002"
+DisplayName = "Job Notify"
+Icon = ""
